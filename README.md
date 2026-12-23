@@ -6,7 +6,7 @@ GTFS feed for the city buses (*busetas*, transporte público colectivo) of Carta
 
 This feed is unofficial. The lines were recorded in 2019 and updated to the changes of 2025. Most headways are from 2019. All passing times and most stops are estimates, and some routes may have changed. The [release notes](https://github.com/ColombiaTransit/gtfs-cartagena-urbanas/releases/latest) list all routes and assumptions.
 
-Transcaribe is in [gtfs-cartagena](https://github.com/ColombiaTransit/gtfs-cartagena). Stops that are the same in both feeds have the same `stop_id`.
+**For a trip planner**, use [gtfs-cartagena-metropolitana.zip](https://github.com/ColombiaTransit/gtfs-cartagena/releases/latest/download/gtfs-cartagena-metropolitana.zip): Transcaribe and the city buses in one feed. It is made in [gtfs-cartagena](https://github.com/ColombiaTransit/gtfs-cartagena). Stops that are the same have the same `stop_id` in both feeds, so do not change those IDs here. Do not load the combined feed together with the separate feeds: all trips would then be there twice.
 
 ## Building and releasing
 
@@ -29,5 +29,4 @@ This writes `build/gtfs-cartagena-urbanas.zip` from the tables in `data/`. The c
 
 - Find out which routes run today, and their real headway.
 - Find the streets of route 37 in the decision of 2025.
-- Publish one feed with Transcaribe and the city buses together.
 - Add the buses to Arroyo Grande and Arroyo de Piedra.
