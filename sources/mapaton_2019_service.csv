@@ -1,0 +1,57 @@
+line,name,run_min,weekday_05:30,weekday_10:00,weekday_16:00,saturday_05:30,sunday_05:30
+C01--1,Bus Bayunca: Marbella - Bayunca,92,5.0,6.0,6.0,9.1,11.3
+C01--2,Bus Bayunca: Bayunca - Marbella,80,6.0,4.0,9.0,10.1,12.7
+C02--1,Bus Vehitrans: Bocagrande - San José,70,9.0,11.0,11.0,16.5,20.7
+C02--2,Bus Vehitrans: San José - Bocagrande,71,11.0,11.0,9.0,16.5,20.7
+C03--1,Bus Socorro: Castillogrande - Pozón,119,4.0,4.0,4.0,6.4,8.0
+C03--2,Bus Socorro: Pozón - Castillogrande,119,3.0,3.0,3.0,4.8,6.0
+C04--1,Bus Microbús: Marbella - Rodeo,79,10.0,7.0,5.0,11.7,14.7
+C04--2,Bus Microbús: Rodeo - Marbella,92,5.0,7.0,10.0,11.7,14.7
+C05A--1,Bus Cootransurb: Marbella - Flor del Campo: A,60,7.0,6.0,6.0,10.1,12.7
+C05A--2,Bus Cootransurb: Flor del Campo - Marbella: A,59,7.0,6.0,8.0,11.2,14.0
+C05B--1,Bus Cootransurb: Marbella - Flor del Campo: B,90,6.0,5.0,6.0,9.1,11.3
+C05B--2,Bus Cootransurb: Flor del campo - Marbella: B,60,7.0,5.0,9.0,11.2,14.0
+C05C--1,Bus Cootransurb: Marbella - Flor del Campo: C,99,5.0,11.0,7.0,12.3,15.3
+C05C--2,Bus Cootransurb: Flor del campo - Marbella: C,80,6.0,9.0,5.0,10.7,13.3
+C06A--1,Bus Ternera Villagrande: Puerto Duro - Pozón,60,4.0,3.0,5.0,6.4,8.0
+C06A--2,Bus Ternera Villagrande: Pozón- Puerto Duro,60,3.0,3.0,4.0,5.3,6.7
+C06B--1,Bus Ternera San José: Puerto Duro - Terminal,114,4.0,4.0,3.0,5.9,7.3
+C06B--2,Bus Ternera San José: Terminal - Puerto Duro,69,3.0,2.0,5.0,5.3,6.7
+C07--1,Bus Microbús: Marbella - Rodeo,90,4.0,4.0,9.0,9.1,11.3
+C07--2,Bus Microbús: Rodeo - Marbella,89,5.0,10.0,5.0,10.7,13.3
+C08--1,Bus Pemape: Puerto Duro - Punta Canoas,50,4.0,5.0,3.0,6.4,8.0
+C08--2,Bus Pemape: Punta Canoas - Puerto Duro,85,6.0,7.0,6.0,10.1,12.7
+C09--1,Bus Caracoles: Puerto Duro - Membrillal,95,5.0,5.0,5.0,8.0,10.0
+C09--2,Bus Caracoles: Membrillal - Puerto Duro,75,5.0,6.0,6.0,9.1,11.3
+C10--1,Bus Pasacaballos: Puerto Duro - Pasacaballos,80,5.0,5.0,6.0,8.5,10.7
+C10--2,Bus Pasacaballos: Pasacaballos - Puerto Duro,69,6.0,5.0,5.0,8.5,10.7
+C11--1,Bus Metrocar: Marbella - Terminal,55,20.0,11.0,12.0,22.9,28.7
+C11--2,Bus Metrocar: Terminal - Marbella,60,12.0,11.0,20.0,22.9,28.7
+C12--1,Bus Vehitrans: Boquilla - San José,99,4.0,5.0,2.0,5.9,7.3
+C12--2,Bus Vehitrans: San José - Boquilla,114,5.0,5.0,4.0,7.5,9.3
+C13--1,Bus Vehitrans: Bocagrande - San José,70,8.0,7.0,9.0,12.8,16.0
+C13--2,Bus Vehitrans: San José - Bocagrande,69,9.0,8.0,10.0,14.4,18.0
+C14--1,Bus Paraguay Junín: Bocagrande - Flor del Campo,110,5.0,2.0,6.0,6.9,8.7
+C14--2,Bus Paraguay Junín: Flor del Campo - Bocagrande,100,4.0,5.0,3.0,6.4,8.0
+C15--1,Bus Zaragocilla: Laguito - Flor del Campo,94,11.0,11.0,13.0,18.7,23.3
+C15--2,Bus Zaragocilla: Flor del Campo - Laguito,95,11.0,11.0,12.0,18.1,22.7
+C16--1,Bus Vehitrans: Manzanillo - Rodeo,124,8.0,10.0,11.0,15.5,19.3
+C16--2,Bus Vehitrans: Rodeo - Manzanillo,125,11.0,8.0,11.0,16.0,20.0
+C17--1,Bus Campestre: Bocagrande - Rodeo,124,4.0,4.0,2.0,5.3,6.7
+C17--2,Bus Campestre: Rodeo - Bocagrande,124,2.0,2.0,4.0,4.3,5.3
+C18--1,Bus Bosque Albornoz: Marbella - Colinas,64,10.0,18.0,10.0,20.3,25.3
+C18--2,Bus Bosque Albornoz: Colinas - Marbella,65,10.0,18.0,10.0,20.3,25.3
+C19--1,Bus Cootransurb Arjona: Terminal - Arjona,45,3.0,7.0,3.0,6.9,8.7
+C19--2,Bus Cootransurb Arjona: Arjona - Terminal,50,2.0,3.0,3.0,4.3,5.3
+C20--1,Bus Vehitrans: Laguito - Boquilla,30,3.0,,3.0,4.8,6.0
+C20--2,Bus Vehitrans: Boquilla - Laguito,30,3.0,,3.0,4.8,6.0
+C21--1,Bus Turbaco: Rodeo - Turbaco,24,10.0,9.0,8.0,14.4,18.0
+C21--2,Bus Turbaco: Turbaco - Rodeo,24,9.0,7.0,5.0,11.2,14.0
+C22--1,Bus Turbaco: Rodeo - Bonanza,25,10.0,13.0,9.0,17.1,21.3
+C22--2,Bus Turbaco: Bonanza - Rodeo,25,8.0,8.0,7.0,12.3,15.3
+C23--1,Bus Turbaco: Rodeo - San Pedro,39,3.0,6.0,7.0,8.5,10.7
+C23--2,Bus Turbaco: San Pedro - Rodeo,25,6.0,9.0,12.0,14.4,18.0
+C24--1,Bus Turbaco: Rodeo - Paraíso,30,5.0,7.0,10.0,11.7,14.7
+C24--2,Bus Turbaco: Paraíso - Rodeo,24,5.0,6.0,9.0,10.7,13.3
+C25--1,Bus Turbana: Rodeo - Turbana,40,10.0,11.0,10.0,16.5,20.7
+C25--2,Bus Turbana: Turbana - Rodeo,40,10.0,11.0,10.0,16.5,20.7

@@ -1,0 +1,20 @@
+route_id,short_name,name,agency_id,fare,hours_source,line_source
+15,15,Membrillal - Caracoles - Centro,TPC,urbana,2021,2019
+16,16,Albornoz - Bosque - Centro,TPC,urbana,2021,2019
+20,20,La Boquilla - Laguito,VEHITRANS,urbana,2021,2019
+25,25,Pozón - Socorro - Bosque - Castillogrande,TPC,urbana,2021,2019
+29A,29A,Flor del Campo - INEM - Centro,COOTRANSURB,urbana,2021,2025
+29B,29B,Flor del Campo - Avenida Pedro de Heredia - Centro,COOTRANSURB,urbana,2021,2019
+30A,30A,Flor del Campo - Ciudadela de la Paz - Nuevo Bosque - Centro,COOTRANSURB,urbana,2025,2025
+31,31,Flor del Campo - Zaragocilla - Laguito,TPC,urbana,2021,2019
+34,34,Pasacaballos - Centro,TPC,pasacaballos,2021,2019
+36,36,El Rodeo - San Fernando - Centro,COOINTRACAR,microbus,2021,2019
+37,37,Villa Grande - San Fernando - Socorro - Centro,COOINTRACAR,urbana,2021,2025
+37B,37B,El Rodeo - Campestre - Bocagrande,COOINTRACAR,urbana,2025,2025
+38,38,Punta Canoa - Centro,PEMAPE,punta_canoa,2021,2019
+44,44,Terminal de Transportes - Bosque - Centro,METROCAR,urbana,2021,2019
+46,46,San José de los Campanos - Bocagrande,VEHITRANS,urbana,2021,2019
+47,47,San José de los Campanos - La Boquilla,VEHITRANS,urbana,2025,2025
+47M,47,San José de los Campanos - Manzanillo del Mar,VEHITRANS,manzanillo,2025,2025
+47P,47,San José de los Campanos - Tierra Baja - Puerto Rey,VEHITRANS,urbana,2025,2025
+BAYUNCA,Bayunca,Bayunca - Centro,RENACIENTE,bayunca,2021,2019

@@ -1,0 +1,43 @@
+pattern_id,route_id,line,direction_id,headsign,run_min
+15_0,15,15~2,0,Centro,75
+15_1,15,15~1,1,Membrillal,95
+16_0,16,16~2,0,Centro,65
+16_1,16,16~1,1,Albornoz,64
+20_0,20,20~2,0,Laguito,30
+20_1,20,20~1,1,La Boquilla,30
+25_0,25,25~2,0,Castillogrande,119
+25_1,25,25~1,1,Pozón,119
+29A_0,29A,29A~2,0,Centro,60
+29A_1,29A,29A~1,1,Flor del Campo,90
+29B_0,29B,29B~2,0,Centro,59
+29B_1,29B,29B~1,1,Flor del Campo,60
+30A_0,30A,30A~2,0,Centro,91
+30A_1,30A,30A~1,1,Flor del Campo,111
+31_0,31,31~2,0,Laguito,95
+31_1,31,31~1,1,Flor del Campo,94
+34_0,34,34~2,0,Centro,69
+34_1,34,34~1,1,Pasacaballos,80
+36_0,36,36~2,0,Centro,92
+36_1,36,36~1,1,El Rodeo,79
+37_0,37,37~2,0,Centro,99
+37_1,37,37~1,1,Villa Grande,97
+37B_0,37B,37B~2,0,Bocagrande por Zaragocilla,105
+37B_1,37B,37B~1,1,El Rodeo por Zaragocilla,105
+37B2_0,37B,37B2~2,0,Bocagrande por Crisanto Luque,100
+37B2_1,37B,37B2~1,1,El Rodeo por Crisanto Luque,117
+38_0,38,38~2,0,Centro,85
+38_1,38,38~1,1,Punta Canoa,50
+44_0,44,44~2,0,Centro,60
+44_1,44,44~1,1,Terminal de Transportes,55
+46A_0,46,46A~1,0,Bocagrande,70
+46A_1,46,46A~2,1,San José de los Campanos,71
+46B_0,46,46B~2,0,Bocagrande,69
+46B_1,46,46B~1,1,San José de los Campanos,70
+47_0,47,47~2,0,La Boquilla,114
+47_1,47,47~1,1,San José de los Campanos,99
+47M_0,47M,47M~2,0,Manzanillo del Mar,127
+47M_1,47M,47M~1,1,San José de los Campanos,125
+47P_0,47P,47P~2,0,Puerto Rey por Tierra Baja,109
+47P_1,47P,47P~1,1,San José de los Campanos,118
+50_0,BAYUNCA,50~2,0,Centro,80
+50_1,BAYUNCA,50~1,1,Bayunca,92
