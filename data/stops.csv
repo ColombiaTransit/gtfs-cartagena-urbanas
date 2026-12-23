@@ -1,0 +1,904 @@
+stop_id,stop_name,lat,lon,source
+242087,Aguas de Cartagena,10.3923049,-75.4849711,transcaribe
+242088,Bicentenario Mz 75,10.425277,-75.44426,transcaribe
+242089,Bellavista Mz I Lt 5,10.3728422,-75.5041355,transcaribe
+242090,Cancha Bambino,10.4221699,-75.5535637,transcaribe
+242091,Calle 67,10.442835,-75.520154,transcaribe
+242092,Centro Comercial San Fernando,10.384237,-75.468734,transcaribe
+242094,Clínica ESE Rafael Calvo,10.379071,-75.475927,transcaribe
+242095,Arepizza,10.382531,-75.473363,transcaribe
+242096,Baby Celnet Celulares,10.374936,-75.480889,transcaribe
+242102,Colegio Gustavo Pulecio Gómez,10.415196,-75.444385,transcaribe
+242103,CAI Arrocera,10.4073581,-75.4948255,transcaribe
+242106,CC. San Fernando,10.3848202,-75.4658121,transcaribe
+242107,Cruz Roja,10.40551,-75.510037,transcaribe
+242108,Cementerio Jardines de Cartagena,10.387489,-75.473851,transcaribe
+242109,Edificio La Marina,10.41496,-75.550423,transcaribe
+242110,Cervecería Águila,10.376661,-75.460636,transcaribe
+242111,Ciudad del Bicentenario 1,10.424859,-75.442497,transcaribe
+242114,Entrada Buenas Aires,10.390313,-75.491987,transcaribe
+242115,Cll 14 Entrada Golf,10.3824721,-75.4969686,transcaribe
+242116,Coca Cola,10.4013828,-75.5216745,transcaribe
+242117,El Refugio,10.397426,-75.518228,transcaribe
+242119,Estación de Policía Nuevo Bosque,10.387701,-75.507461,transcaribe
+242121,Colegio Olga González Arrauth,10.390627,-75.5161384,transcaribe
+242123,Conjunto Residencial Tacarigua,10.394198,-75.490932,transcaribe
+242126,Dg 30 entre Kr 50 y Cl 30D,10.405552,-75.503187,transcaribe
+242129,Iglesia La Consolata,10.378379,-75.480054,transcaribe
+242130,Efecty Socorro MG1 L22,10.379679,-75.481651,transcaribe
+242131,El Cariñoso,10.4039893,-75.4570681,transcaribe
+242132,Iglesia Cristiana El Acta del Pacto,10.373897,-75.475233,transcaribe
+242133,El Marión No. 46-43,10.398966,-75.518481,transcaribe
+242134,Kr 68 entre Cl 21 y 19,10.383335,-75.486377,transcaribe
+242135,Entrada La Troncal,10.389966,-75.494102,transcaribe
+242139,Entrada San Isidro No. 53-58,10.38885,-75.514181,transcaribe
+242140,Excursiones María Elena,10.389766,-75.503466,transcaribe
+242141,Ferreterías y Materiales El Educador,10.374441,-75.478109,transcaribe
+242144,Frente Berlitz,10.401866,-75.555094,transcaribe
+242145,Global Center,10.439257,-75.530315,transcaribe
+242148,Mz 68 Lt 1,10.379969,-75.496875,transcaribe
+242150,Iglesia Ternera,10.384187,-75.4656726,transcaribe
+242153,Olímpica Caracoles,10.3907378,-75.4888442,transcaribe
+242154,Ipanema,10.4004463,-75.4664129,transcaribe
+242155,Kr 78A con Cl 4,10.371935,-75.48173,transcaribe
+242159,La Algodonera,10.377037,-75.471564,transcaribe
+242162,Parque Lorduy,10.381829,-75.480118,transcaribe
+242163,Portal de Belén,10.385809,-75.49405,transcaribe
+242166,Martínez Martelo Dg 22 No. 20-50,10.4089647,-75.5217522,transcaribe
+242168,Sala de Belleza Montero,10.389539,-75.491563,transcaribe
+242169,Mitsubishi,10.408007,-75.514494,transcaribe
+242171,Nueva Jerusalén La Consolata,10.379581,-75.481397,transcaribe
+242172,Restaurante Chung Fa,10.378827,-75.472568,transcaribe
+242173,Teatro Heredia,10.42738,-75.551172,transcaribe
+242175,Palmas de Salamanca,10.403454,-75.4577,transcaribe
+242182,Tienda y Terraza Zona Verde,10.382355,-75.473534,transcaribe
+242183,Villa de Aranjuez Mz 1G,10.422171,-75.441748,transcaribe
+242185,Amberes,10.407073,-75.512863,transcaribe
+242186,Quintas del Manantial,10.377062,-75.46082,transcaribe
+242190,Bicentenario Mz 79,10.426526,-75.443383,transcaribe
+242191,Supergiros Bruselas,10.401858,-75.519344,transcaribe
+242195,Cancha Microfútbol El Campestre,10.3839944,-75.4945734,transcaribe
+242197,Biblioteca Distrital,10.388814,-75.481368,transcaribe
+242200,Centro Comercial Santa Lucía,10.391647,-75.480237,transcaribe
+242202,Calle del Mamón,10.3995493,-75.5206069,transcaribe
+242204,Tv 50 entre Cl 30C y 30D,10.402361,-75.502776,transcaribe
+242205,Clínica ESE Rafael Calvo,10.379133,-75.475815,transcaribe
+242207,Centro Comercial La Plazuela,10.390482,-75.478655,transcaribe
+242208,Villa Vanessa,10.381311,-75.463105,transcaribe
+242213,Bajo San Isidro,10.3871419,-75.5114821,transcaribe
+242215,Colegio INEM,10.389388,-75.49747,transcaribe
+242217,Danna Express,10.395943,-75.495746,transcaribe
+242219,Central de Abastos,10.405796,-75.452237,transcaribe
+242220,Bomba Petromil,10.401535,-75.462921,transcaribe
+242221,Edificio Olga,10.415123,-75.538444,transcaribe
+242222,Cruz Roja,10.405625,-75.510396,transcaribe
+242225,Entrada Ceballos,10.3848307,-75.5070242,transcaribe
+242227,Ciudad del Bicentenario 2,10.423823,-75.445065,transcaribe
+242228,Colegio de la Policía Nacional,10.382166,-75.466004,transcaribe
+242229,Estación Terpel,10.420304,-75.431956,transcaribe
+242230,El Rodeo,10.374704,-75.458859,transcaribe
+242236,Frente Maternidad,10.40442,-75.552922,transcaribe
+242237,Districarnes JG,10.379881,-75.486341,transcaribe
+242238,Iglesia Nuestra Señora del Carmelo,10.380108,-75.489762,transcaribe
+242242,Carrera 6,10.447174,-75.51741,transcaribe
+242243,Kr 68 entre Cl 22 y 24,10.384996,-75.485655,transcaribe
+242245,Entrada Simón Bolívar,10.380071,-75.463729,transcaribe
+242250,Frente Central de Abastos,10.406858,-75.451461,transcaribe
+242251,Entrada Manzanillo,10.392215,-75.522234,transcaribe
+242253,Los Jardines,10.379699,-75.483174,transcaribe
+242258,Mz 96 Lt 28 Calamares,10.396531,-75.498641,transcaribe
+242259,Mz 24 Lt 38,10.399754,-75.516328,transcaribe
+242261,Hospital Universitario,10.401911,-75.503872,transcaribe
+242267,El Boquetillo,10.428875,-75.548947,transcaribe
+242268,Paseo de la Castellana,10.393293,-75.48908,transcaribe
+242269,Parque Piedra de Bolívar,10.404742,-75.507581,transcaribe
+242272,Entrada Las Palmeras,10.399099,-75.469325,transcaribe
+242273,Portal de Medellín,10.37969,-75.470139,transcaribe
+242274,Piedra de Bolívar,10.404521,-75.507378,transcaribe
+242276,La Princesa,10.3811609,-75.4645112,transcaribe
+242278,Salida Perimetral Sector Rafael Núñez,10.4079649,-75.4979718,transcaribe
+242279,Restaurante En Pin,10.395635,-75.493265,transcaribe
+242281,Marval,10.3885243,-75.4678881,transcaribe
+242282,Hogar de Bien,10.37438,-75.471932,transcaribe
+242284,Tacarigua 1,10.391186,-75.491075,transcaribe
+242285,Parque de las Américas,10.442522,-75.523321,transcaribe
+242286,Nuevo Campestre Mz G Lt 2,10.378629,-75.499473,transcaribe
+242291,Parque 11 de Noviembre,10.377813,-75.468094,transcaribe
+242293,Villa de la Candelaria,10.4019738,-75.461888,transcaribe
+242294,Variedades Solo Kato,10.375421,-75.480715,transcaribe
+242297,La Cuchilla,10.4040368,-75.5216074,transcaribe
+242299,Punta Alta,10.382944,-75.497809,transcaribe
+242301,Super Mercado Precio Fácil,10.379831,-75.486617,transcaribe
+242303,Mz 49 Lt 16,10.391759,-75.500105,transcaribe
+242304,Tienda El Puente.com,10.379045,-75.490372,transcaribe
+242307,Universidad de Cartagena,10.403475,-75.505597,transcaribe
+242309,Viper,10.382847,-75.465677,transcaribe
+242310,Portus,10.409185,-75.5315,transcaribe
+242311,SENA Ternera,10.374921,-75.458695,transcaribe
+242312,Terraza Los Luceros,10.393989,-75.499087,transcaribe
+242313,Tv 54 con Dg 22,10.388408,-75.515596,transcaribe
+242315,Abastos Giraldo,10.4179472,-75.4468623,transcaribe
+242317,Amberes,10.40724,-75.513317,transcaribe
+242318,Balcones de Cerezos,10.3968478,-75.4778633,transcaribe
+242319,Arte Calamari,10.384196,-75.472357,transcaribe
+242321,Biblioteca Distrital,10.389173,-75.481157,transcaribe
+242323,Brasas de Cartagena,10.38139,-75.479637,transcaribe
+242324,Bomba Terpel,10.441478,-75.52712,transcaribe
+242325,Calamarí,10.378885,-75.472383,transcaribe
+242326,Camagüey Sector La Gloria,10.395899,-75.493902,transcaribe
+242327,Cancha Microfútbol Martínez Martelo,10.4076668,-75.5225542,transcaribe
+242331,Centro Comercial Mío,10.4020767,-75.4605255,transcaribe
+242336,Clínica Blas de Lezo,10.391797,-75.486751,transcaribe
+242337,Cll 35 No 100-27,10.383973,-75.461258,transcaribe
+242340,Colegio Dulce Corazón de María,10.385425,-75.479692,transcaribe
+242342,Colegio Modelo de la Costa,10.43216,-75.543994,transcaribe
+242343,Colombiatón Mz 3G Casa 470,10.41708,-75.445883,transcaribe
+242344,Colegio Juan José Nieto,10.386669,-75.481596,transcaribe
+242348,DATT,10.435907,-75.537329,transcaribe
+242351,El Cabrero,10.434021,-75.54073,transcaribe
+242353,EDS Esso Bruselas,10.405157,-75.520346,transcaribe
+242357,Entrada Nuevo Bosque,10.388125,-75.504706,transcaribe
+242358,Entrada El Cabrero,10.434343,-75.539901,transcaribe
+242359,Entrada Almirante Colón,10.3894398,-75.4958877,transcaribe
+242360,Entrada Viejo Porvenir,10.3978134,-75.4793948,transcaribe
+242361,Ferretería Antioquia,10.389584,-75.476789,transcaribe
+242362,Flor del Campo Mz 1C Lt 4,10.4186357,-75.4476213,transcaribe
+242363,Estadio de Fútbol San Fernando,10.379821,-75.475047,transcaribe
+242366,Hogar Infantil Dulces Sonrisas,10.400653,-75.50193,transcaribe
+242367,Hospital Universitario,10.401741,-75.50373,transcaribe
+242372,Institución Educativa Mercedes Abrego,10.379702,-75.470801,transcaribe
+242374,Iglesia Cristo Rey,10.444774,-75.517638,transcaribe
+242378,Kr 68 entre Cl 22A y 22,10.385058,-75.485882,transcaribe
+242379,Kr 68 entre Cl 16 y 17,10.380619,-75.48761,transcaribe
+242380,La Bodega del Tablón,10.386134,-75.471565,transcaribe
+242382,La Sevillana 1,10.4168491,-75.4390246,transcaribe
+242383,La Bonguita,10.386364,-75.472197,transcaribe
+242386,Los Jardines MG2 L16,10.379808,-75.483488,transcaribe
+242388,Megaluminios,10.4015358,-75.4640687,transcaribe
+242390,Mz 25 Lt 42,10.4103101,-75.5376041,transcaribe
+242393,Mz 56 Lt 8,10.3914132,-75.503068,transcaribe
+242399,Olaya Sector La Central,10.4058201,-75.4873261,transcaribe
+242400,Parque Plan 134,10.383627,-75.479897,transcaribe
+242401,Patinódromo,10.379088,-75.497381,transcaribe
+242404,Parque de los Calamares,10.396998,-75.499017,transcaribe
+242405,Piko Riko,10.3926399,-75.4822862,transcaribe
+242406,Portales de Alicante,10.4029129,-75.459238,transcaribe
+242407,Postobón,10.388729,-75.521225,transcaribe
+242410,Restaurante La Florida,10.374325,-75.4776272,transcaribe
+242417,Tienda El Puentecito,10.380098,-75.491514,transcaribe
+242422,Universidad de Cartagena,10.403536,-75.505521,transcaribe
+242424,Tienda La Rebaja Oficial,10.3946502,-75.4972959,transcaribe
+242425,Veterinaria Los Campanos,10.381494,-75.46308,transcaribe
+242426,Villa Rosita,10.398568,-75.470132,transcaribe
+242428,Urbanización La India,10.41103,-75.444473,transcaribe
+242429,Villa del Sol,10.38742,-75.467633,transcaribe
+242432,Ara Buenos Aires,10.39329,-75.520558,transcaribe
+242436,Bicentenario Mz 35 Lt 1,10.42337,-75.447644,transcaribe
+242437,Bloc Port,10.376043,-75.504073,transcaribe
+242438,Boquete Paz Concordia San Diego,10.427604,-75.544905,transcaribe
+242439,Brisas de Galicia,10.39061,-75.449038,transcaribe
+242440,Calle 14 65-34,10.379061,-75.489688,transcaribe
+242441,Campanos Cll35 No 101-08,10.382936,-75.460234,transcaribe
+242442,Caracoles Mz 1 Lt 11,10.389704,-75.491692,transcaribe
+242443,Casa Justicia Chiquinquirá,10.4067672,-75.491513,transcaribe
+242447,Centro Cristiana Nueva Vida,10.383755,-75.480476,transcaribe
+242448,Chapacua,10.3996258,-75.4803818,transcaribe
+242449,Cl 27A Bis entre Kr 65 y 65A,10.389797,-75.487563,transcaribe
+242450,Cll 10,10.40588,-75.551625,transcaribe
+242451,Cll 5A,10.399376,-75.557635,transcaribe
+242453,Clínica El Bosque,10.388638,-75.502123,transcaribe
+242455,Colegio Naval,10.386253,-75.481187,transcaribe
+242456,Conjunto Residencial Edificio Michael,10.412546,-75.536883,transcaribe
+242459,Colegio Fernández Baena,10.396215,-75.52036,transcaribe
+242460,Dg 30 con Cl 30C,10.405403,-75.50501,transcaribe
+242462,Del Gordo,10.380624,-75.496645,transcaribe
+242463,Costa Azul,10.432911,-75.542989,transcaribe
+242465,El Campesino,10.390802,-75.478878,transcaribe
+242467,Edificio Altamar,10.437117,-75.53358,transcaribe
+242469,Entrada Las Palmeras,10.4007945,-75.4701895,transcaribe
+242470,EDS Mobil El Bosque,10.40851,-75.52137,transcaribe
+242471,Entrada Nuevo Paraíso,10.4014461,-75.4717585,transcaribe
+242472,Entrada Amarilo,10.3888145,-75.4682636,transcaribe
+242475,Entrada Fredonia,10.4023484,-75.4739499,transcaribe
+242476,Frente a Sociedad Portuaria,10.407738,-75.529099,transcaribe
+242478,Hogar San Pedro Claver,10.397718,-75.521895,transcaribe
+242479,Entre Cll 12 y Cll 13,10.410503,-75.550433,transcaribe
+242480,Estadio de Softbol,10.373984,-75.471971,transcaribe
+242481,Hotel Confort,10.382454,-75.466113,transcaribe
+242482,Frente Parque Apolo,10.4301,-75.5446,transcaribe
+242487,Institución Educativa San Lucas,10.376914,-75.490921,transcaribe
+242488,Kr 78A entre Cl 3O y 4,10.371685,-75.481832,transcaribe
+242490,Iglesia San Enrique,10.392398,-75.499434,transcaribe
+242491,Kr 68 entre Cl 18 y 17,10.381204,-75.487583,transcaribe
+242494,Kr 1 entre Cl 43 y 44,10.433328,-75.541761,transcaribe
+242495,Kr 68 entre Cl 26 y 26A,10.387795,-75.485587,transcaribe
+242496,La Caci-K Cll30 50A-115,10.400503,-75.501531,transcaribe
+242497,La Sevillana 2,10.418904,-75.440901,transcaribe
+242501,Los Corales,10.3854534,-75.5007452,transcaribe
+242503,Napoleón Perea,10.38976,-75.493943,transcaribe
+242506,Mz 27 Lt 18,10.408901,-75.532176,transcaribe
+242507,Paradero Provisional,10.392799,-75.516592,transcaribe
+242508,Nuevo Oriente (Báscula),10.3880494,-75.5133221,transcaribe
+242510,Olímpica 13 de Junio,10.4019368,-75.4820609,transcaribe
+242512,Parque Chile,10.399784,-75.517825,transcaribe
+242515,Parque Santa Mónica,10.389156,-75.476392,transcaribe
+242516,Olímpica San Fernando,10.381933,-75.469298,transcaribe
+242517,Proleca,10.3824748,-75.5011958,transcaribe
+242520,Plaza Colón,10.389623,-75.495969,transcaribe
+242522,Sociedad Portuaria,10.407768,-75.529393,transcaribe
+242524,Puente Peatonal Cll Periodistas,10.388658,-75.517089,transcaribe
+242525,Restaurante Nueva Fortuna China,10.38607,-75.493883,transcaribe
+242526,Portales de San Fernando,10.37932,-75.478408,transcaribe
+242531,Saludarte,10.416326,-75.540739,transcaribe
+242532,U. San Buenaventura,10.3862712,-75.466606,transcaribe
+242537,Villa Rubia,10.379241,-75.478493,transcaribe
+242539,Universidad del Sinú,10.388971,-75.499989,transcaribe
+242540,Vidrios y Aluminios 1A,10.37361,-75.5002892,transcaribe
+242541,Tv 33 con 29B,10.40922,-75.51877,transcaribe
+242542,Urbanización La India,10.410716,-75.445355,transcaribe
+242545,Altamare,10.4003856,-75.4661018,transcaribe
+242546,Auto Coreano,10.390898,-75.489023,transcaribe
+242547,Barbería Plus,10.387845,-75.491924,transcaribe
+242549,Ara San José,10.383845,-75.461708,transcaribe
+242550,Bicentenario Mz 7 Lt 1,10.421551,-75.449767,transcaribe
+242551,Bosque No. 45-57,10.39897,-75.520242,transcaribe
+242552,C.C. Neus Alameda La Victoria,10.383799,-75.472636,transcaribe
+242553,Bodega Copetran,10.389605,-75.520743,transcaribe
+242554,Bellavista Hotel,10.435529,-75.538304,transcaribe
+242555,Cancha 2,10.38218,-75.495935,transcaribe
+242560,Chinatown,10.39248,-75.48513,transcaribe
+242561,Centro Industrial Ternera,10.379108,-75.4627,transcaribe
+242564,Club Cartagena,10.3977128,-75.5599064,transcaribe
+242566,Clínica El Bosque,10.3883766,-75.5021051,transcaribe
+242569,Colegio Octaviana,10.408224,-75.515022,transcaribe
+242572,Cl 27A Bis entre Kr 68 y Tv 54A,10.389957,-75.487371,transcaribe
+242575,Dg 30 entre Cl 30A y Kr 49,10.405172,-75.507304,transcaribe
+242576,Crisanto Luque Los Olivos No. 52-49,10.391022,-75.51609,transcaribe
+242578,Efecty Caracoles,10.387697,-75.492176,transcaribe
+242579,Edificio Conjunto Militar Los Corales,10.3867593,-75.501751,transcaribe
+242581,Droguería y Variedades María V,10.374653,-75.479435,transcaribe
+242582,Conjunto Residencial Tacarigua,10.393852,-75.491557,transcaribe
+242585,Entrada Los Caracoles,10.390218,-75.491309,transcaribe
+242587,DIAN,10.4094132,-75.5344847,transcaribe
+242590,Ferretería y Variedades El Chico,10.373947,-75.475,transcaribe
+242594,Frente Porvenir,10.402751,-75.554304,transcaribe
+242595,Horizontes,10.386384,-75.449862,transcaribe
+242596,Frente Ed. Grupo Area,10.408279,-75.550782,transcaribe
+242597,Entrada Pozón,10.4057542,-75.4536483,transcaribe
+242599,Iglesia La Consolata,10.378083,-75.480069,transcaribe
+242601,I.E. Soledad Acosta de Samper,10.380055,-75.474971,transcaribe
+242603,Kr 68 entre Kr 66 y Cl 25,10.387599,-75.485842,transcaribe
+242604,Kr 68 entre Cl 19 y 21,10.383195,-75.486313,transcaribe
+242605,Kr 1 entre Cl 47 y 46,10.436439,-75.536824,transcaribe
+242612,Institución Educativa San Lucas,10.3770847,-75.4908103,transcaribe
+242617,La Algodonera,10.376418,-75.471696,transcaribe
+242620,Navitrans,10.38851,-75.517589,transcaribe
+242622,Las Palmeras,10.398356,-75.471098,transcaribe
+242624,Olímpica Alto Bosque,10.3943548,-75.5172649,transcaribe
+242627,Mi Vaquita,10.384325,-75.469143,transcaribe
+242630,Parque Indupollo,10.376783,-75.498146,transcaribe
+242632,Olaya Sector El Tancón,10.4084107,-75.5003643,transcaribe
+242633,Portales de San Fernando III,10.380054,-75.479535,transcaribe
+242634,Prosegur (Villa León),10.383873,-75.500204,transcaribe
+242638,San Isidro No. 25-43,10.387588,-75.511119,transcaribe
+242639,SonoMarcas,10.39224,-75.481569,transcaribe
+242640,Restaurante Bumangués,10.394099,-75.522154,transcaribe
+242643,Terrazas de San Sebastián,10.4383013,-75.5318186,transcaribe
+242644,TCC,10.400938,-75.51884,transcaribe
+242645,Terraza de los Luceros,10.394353,-75.498886,transcaribe
+242648,U. San Buenaventura,10.3860707,-75.4661018,transcaribe
+242650,Tv 33 entre Kr 22 y 23,10.408081,-75.520809,transcaribe
+242652,Urbanización Sevilla,10.388137,-75.474518,transcaribe
+242653,Villa Sol,10.382524,-75.450576,transcaribe
+242655,Villa Grande 2,10.378635,-75.451274,transcaribe
+242657,Tienda La Nacional (Cll30 53-18),10.399316,-75.499735,transcaribe
+242658,Universidad del Sinú,10.3887829,-75.4997796,transcaribe
+244268,Frente a Las Américas,10.458268,-75.507719,transcaribe
+244270,Morros Vitri,10.466537,-75.499856,transcaribe
+244272,Frente a Serena del Mar,10.505306,-75.473558,transcaribe
+244274,Playa Azul,10.457745,-75.508986,transcaribe
+244275,Frente a Barcelona de Indias,10.515632,-75.468922,transcaribe
+244277,Murano,10.464336,-75.501866,transcaribe
+244278,Las Ramblas,10.515063,-75.469458,transcaribe
+244279,Boquilla 1,10.476294,-75.491959,transcaribe
+244280,Boquilla 2,10.468679,-75.498011,transcaribe
+245181,Surtimax,10.4342707,-75.5312473,transcaribe
+245184,Parque San Pedro,10.4351306,-75.5294824,transcaribe
+245188,Espíritu del Manglar,10.4268081,-75.5387628,transcaribe
+245197,Frente al Mercado de Santa Rita,10.4365841,-75.527578,transcaribe
+289243,Terrazas de San Sebastián,10.4386416,-75.5316442,transcaribe
+301628,Frente a Chatarrería,10.4128638,-75.4536939,transcaribe
+301629,Corazón de Jesús (Mz 211),10.4155809,-75.4552549,transcaribe
+301630,Frente Tienda Florecer,10.4180501,-75.4566202,transcaribe
+301631,Frente a Polideportivo El 20,10.4205852,-75.4579908,transcaribe
+301632,Frente a Panadería la Bendición de Dios,10.4229277,-75.4593024,transcaribe
+301633,Mz A1 Torre 5,10.424587,-75.461365,transcaribe
+301638,Sector La Unión Mz H,10.4225452,-75.4591575,transcaribe
+301639,Hogar Family Mis Primeros Pasos,10.4209176,-75.4582483,transcaribe
+301640,Sector Minuto de Dios (Lote),10.4176913,-75.4564431,transcaribe
+301641,Miramar Mz 201 Lote 12,10.414961,-75.4549304,transcaribe
+301642,Al lado de Chatarrería,10.4124971,-75.4536375,transcaribe
+U0001,Punta Canoa,10.554795,-75.497078,estimated
+U0002,Avenida Pedro de Heredia con Avenida Rafael Núñez,10.427137,-75.544387,estimated
+U0003,Punta Canoa,10.556678,-75.488333,estimated
+U0004,Punta Canoa,10.561499,-75.480779,estimated
+U0005,Punta Canoa,10.564371,-75.47354,estimated
+U0006,Punta Canoa,10.561005,-75.465447,estimated
+U0007,Pontezuela,10.559571,-75.456511,estimated
+U0008,Pontezuela,10.552294,-75.456982,estimated
+U0009,Pontezuela,10.54818,-75.458334,estimated
+U0010,Pontezuela,10.556351,-75.454711,estimated
+U0011,Pontezuela,10.553702,-75.448164,estimated
+U0012,Pontezuela,10.546338,-75.443043,estimated
+U0013,Pontezuela,10.540192,-75.436637,estimated
+U0014,Pontezuela,10.539852,-75.427822,estimated
+U0015,Pontezuela,10.539325,-75.418737,estimated
+U0016,Bayunca,10.538673,-75.409688,estimated
+U0017,Bayunca,10.537126,-75.40079,estimated
+U0018,Bayunca,10.530788,-75.397792,estimated
+U0019,La Cordialidad - Bayunca,10.522363,-75.400754,estimated
+U0020,Bayunca,10.514025,-75.402763,estimated
+U0021,Bayunca,10.505646,-75.405839,estimated
+U0022,La Cordialidad,10.496903,-75.407763,estimated
+U0023,La Cordialidad,10.488119,-75.40963,estimated
+U0024,La Cordialidad,10.479398,-75.41146,estimated
+U0025,La Cordialidad,10.470558,-75.412638,estimated
+U0026,La Cordialidad,10.461681,-75.411282,estimated
+U0027,La Cordialidad,10.453135,-75.413102,estimated
+U0028,La Cordialidad,10.444499,-75.415314,estimated
+U0029,La Cordialidad - Flor del Campo,10.43631,-75.418148,estimated
+U0030,La Cordialidad - Flor del Campo,10.42842,-75.422349,estimated
+U0031,La Cordialidad - Flor del Campo,10.422914,-75.429195,estimated
+U0032,La Cordialidad - Flor del Campo,10.420638,-75.431973,estimated
+U0033,La Cordialidad - Flor del Campo,10.418517,-75.434917,estimated
+U0034,La Cordialidad - Flor del Campo,10.416535,-75.437946,estimated
+U0035,Flor del Campo,10.414212,-75.440671,estimated
+U0036,La Cordialidad - Flor del Campo,10.412096,-75.443532,estimated
+U0037,La Cordialidad - El Pozón,10.408173,-75.447928,estimated
+U0038,Diagonal 33 con La Cordialidad,10.397263,-75.473924,estimated
+U0039,Transversal 66 con Diagonal 32,10.404841,-75.484088,estimated
+U0040,Avenida Pedro de Heredia con Carrera 49C,10.406743,-75.50288,estimated
+U0041,Avenida Pedro de Heredia con Carrera 48A,10.407421,-75.506592,estimated
+U0042,Avenida Pedro de Heredia con Carrera 45,10.408045,-75.510002,estimated
+U0043,Avenida Pedro de Heredia con Carrera 44,10.408823,-75.512423,estimated
+U0044,Avenida Pedro de Heredia con Calle 30,10.409199,-75.515894,estimated
+U0045,Avenida Pedro de Heredia con Carrera 34,10.41076,-75.518738,estimated
+U0046,Avenida Pedro de Heredia con Rotonda El Prado,10.412392,-75.521529,estimated
+U0047,Avenida Pedro de Heredia con Carrera 27,10.414235,-75.524441,estimated
+U0048,Avenida Pedro de Heredia con Calle 32,10.417014,-75.52796,estimated
+U0049,Avenida Pedro de Heredia con Carrera 21,10.419832,-75.530367,estimated
+U0050,Avenida Pedro de Heredia con Calle Mompox,10.421979,-75.532901,estimated
+U0051,Avenida Pedro de Heredia con Calle 32B,10.422927,-75.53667,estimated
+U0052,Avenida Pedro de Heredia con Calle Real del Espinal,10.425291,-75.539427,estimated
+U0053,Avenida Pedro de Heredia - Parque Espíritu del Manglar,10.427492,-75.542312,estimated
+U0054,San José de los Campanos,10.383608,-75.456502,estimated
+U0055,Manzanillo del Mar,10.51488,-75.498778,estimated
+U0056,Calle 37 con Carrera 103,10.383482,-75.458137,estimated
+U0057,Diagonal 31A con La Cordialidad,10.392786,-75.480975,estimated
+U0058,Avenida Pedro de Heredia con Transversal 54,10.393302,-75.483211,estimated
+U0059,Transversal 49 con Diagonal 29F,10.391282,-75.504506,estimated
+U0060,Carrera 54 con Diagonal 30,10.394831,-75.504271,estimated
+U0061,Calle 24 con Carrera 51,10.397644,-75.502816,estimated
+U0062,Avenida Rafael Núñez con Calle 39,10.428174,-75.544905,estimated
+U0063,Avenida Rafael Núñez con Calle Real del Cabrero,10.430657,-75.544789,estimated
+U0064,Calle 70 con Carrera 9,10.450361,-75.516826,estimated
+U0065,Vía al Mar con Calle 70,10.452624,-75.514536,estimated
+U0066,Vía al Mar - Crespo,10.45489,-75.511851,estimated
+U0067,Vía al Mar - Hotel Summer,10.45721,-75.509322,estimated
+U0068,Vía al Mar - Crespo,10.460562,-75.504929,estimated
+U0069,Carrera 9 - La Boquilla,10.463237,-75.502483,estimated
+U0070,Vía al Mar - Holiday Inn,10.465798,-75.499938,estimated
+U0071,La Boquilla,10.468018,-75.497059,estimated
+U0072,Vía al Mar - La Boquilla,10.470318,-75.494241,estimated
+U0073,Vía al Mar - La Boquilla,10.472817,-75.491608,estimated
+U0074,Vía al Mar - La Boquilla,10.47549,-75.489151,estimated
+U0075,La Boquilla,10.478346,-75.486923,estimated
+U0076,Vía al Mar - La Boquilla,10.481326,-75.484865,estimated
+U0077,Vía al Mar - Tierra Baja,10.484458,-75.483062,estimated
+U0078,Tierra Baja,10.487724,-75.481518,estimated
+U0079,Vía al Mar - Tierra Baja,10.491069,-75.480161,estimated
+U0080,Vía al Mar - Tierra Baja,10.494515,-75.479112,estimated
+U0081,Vía al Mar - Tierra Baja,10.49777,-75.477615,estimated
+U0082,Vía al Mar - Serena del Mar,10.505516,-75.473125,estimated
+U0083,Vía al Mar - Serena del Mar,10.513687,-75.469907,estimated
+U0084,Vía al Mar - Serena del Mar,10.523805,-75.465069,estimated
+U0085,Vía al Mar - Serena del Mar,10.516565,-75.468751,estimated
+U0086,Vía Manzanillo del Mar - Serena del Mar,10.517386,-75.477733,estimated
+U0087,Manzanillo del Mar,10.520279,-75.485782,estimated
+U0088,Vía Manzanillo del Mar,10.516635,-75.492756,estimated
+U0089,Vía Manzanillo del Mar,10.514064,-75.497459,estimated
+U0090,Calle 5A con Carrera 12,10.393204,-75.549335,estimated
+U0091,La Cordialidad con Rotonda del Pozón,10.4075,-75.449709,estimated
+U0092,Calle 5A con Carrera 9,10.395076,-75.552455,estimated
+U0093,Calle 5A con Carrera 6,10.397282,-75.556024,estimated
+U0094,Avenida Blas de Lezo con Avenida San Martín,10.417976,-75.551862,estimated
+U0095,Avenida Santander - Liga Colombiana Contra el Cáncer,10.42536,-75.553774,estimated
+U0096,Avenida Rafael Núñez con Avenida Santander,10.431581,-75.54555,estimated
+U0097,Calle 47 con Carrera 11,10.434115,-75.534788,estimated
+U0098,Calle 47 con Carrera 17,10.431356,-75.532448,estimated
+U0099,Calle 42 con Carrera 17,10.429017,-75.534732,estimated
+U0100,Calle 39 con Carrera 14,10.429331,-75.537368,estimated
+U0101,Calle 31 con Calle Real del Espinal,10.422793,-75.540909,estimated
+U0102,Carrera 17 con Puente de Manga,10.419897,-75.540795,estimated
+U0103,Calle 26 con Carrera 17,10.417258,-75.542993,estimated
+U0104,Calle 25 con Carrera 16,10.416098,-75.542416,estimated
+U0105,Calle 26 con Carrera 18B,10.415655,-75.539129,estimated
+U0106,Calle 26 con Carrera 21,10.41355,-75.537644,estimated
+U0107,Calle 26 con Carrera 23,10.410805,-75.535986,estimated
+U0108,Avenida El Bosque - Martínez Martelo,10.406155,-75.5262,estimated
+U0109,Avenida El Bosque - Martínez Martelo,10.40504,-75.522726,estimated
+U0110,Corredor Vial de Cartagena - Santa Clara,10.381605,-75.506039,estimated
+U0111,Corredor Vial de Cartagena con Vía Mamonal,10.380618,-75.50217,estimated
+U0112,Calle 5 con Carrera 79,10.374674,-75.480501,estimated
+U0113,Avenida Pedro de Heredia con Carrera 122,10.373173,-75.457207,estimated
+U0114,Avenida Pedro de Heredia con Vía Turbaco,10.370504,-75.454754,estimated
+U0115,Variante de Cartagena - Villa Grande de Indias 2,10.369512,-75.454785,estimated
+U0116,Variante de Cartagena - Villa Grande de Indias 2,10.372431,-75.452647,estimated
+U0117,Villa Grande de Indias 2,10.375861,-75.451589,estimated
+U0118,Variante de Cartagena - Villa Grande de Indias 2,10.379393,-75.4509,estimated
+U0119,Variante de Cartagena - Villa Grande de Indias 1,10.382931,-75.450239,estimated
+U0120,Variante de Cartagena - Villa Grande de Indias 1,10.386466,-75.44956,estimated
+U0121,Villa Grande de Indias 1,10.389985,-75.448829,estimated
+U0122,Variante de Cartagena - San José de Los Campanos,10.393459,-75.44788,estimated
+U0123,La Carolina,10.396928,-75.446913,estimated
+U0124,La Carolina,10.400396,-75.445948,estimated
+U0125,Villa Estrella,10.403752,-75.446873,estimated
+U0126,Manzanillo del Mar,10.514742,-75.498895,estimated
+U0127,San José de los Campanos,10.383693,-75.456596,estimated
+U0128,Vía Manzanillo del Mar,10.517778,-75.491314,estimated
+U0129,Vía Manzanillo del Mar,10.520395,-75.483829,estimated
+U0130,Vía Manzanillo del Mar - Serena del Mar,10.516423,-75.47606,estimated
+U0131,Vía al Mar - Serena del Mar,10.513003,-75.470521,estimated
+U0132,Serena del Mar,10.50704,-75.473921,estimated
+U0133,Vía al Mar - Tierra Baja,10.497569,-75.478163,estimated
+U0134,Tierra Baja,10.494534,-75.480126,estimated
+U0135,Tierra Baja,10.491506,-75.482101,estimated
+U0136,Vía al Mar - Tierra Baja,10.488461,-75.484053,estimated
+U0137,Vía al Mar - La Boquilla,10.485333,-75.485861,estimated
+U0138,La Boquilla,10.4822,-75.487659,estimated
+U0139,Vía al Mar con Calle 78,10.478318,-75.490018,estimated
+U0140,Vía al Mar con Calle 54,10.473734,-75.49433,estimated
+U0141,Vía al Mar con Calle 47,10.471806,-75.495755,estimated
+U0142,Carrera 9 - Crespo,10.461707,-75.504361,estimated
+U0143,Calle 22 con Carrera 9,10.458749,-75.507447,estimated
+U0144,Vía al Mar - Crespo,10.455494,-75.511824,estimated
+U0145,Vía al Mar con Calle 70,10.452757,-75.514793,estimated
+U0146,Vía al Mar - Crespo,10.450839,-75.517837,estimated
+U0147,Avenida Santander con Vía al Mar,10.449078,-75.519674,estimated
+U0148,Parque Lineal Malecón de Crespo,10.446661,-75.522374,estimated
+U0149,Avenida Santander - GHL Relax Hotel Corales de Indias,10.444404,-75.52522,estimated
+U0150,Avenida Santander - San Pedro y Libertad,10.442159,-75.52808,estimated
+U0151,Avenida Santander - Ibis Cartagena Marbella,10.437048,-75.534802,estimated
+U0152,Avenida Daniel Lemaitre con Avenida Luis Carlos López,10.424294,-75.544098,estimated
+U0153,Calle de la Media Luna con Puente de Heredia,10.422081,-75.541436,estimated
+U0154,Calle 30 con Carrera 18,10.420816,-75.538109,estimated
+U0155,Calle 30 con Carrera 19A,10.420513,-75.534469,estimated
+U0156,Calle 30 con Carrera 21D,10.419157,-75.531213,estimated
+U0157,Avenida Pedro de Heredia con Calle 30,10.417097,-75.528575,estimated
+U0158,Avenida Pedro de Heredia con Calle 29D,10.414755,-75.52583,estimated
+U0159,Avenida Pedro de Heredia con Carrera 22,10.412845,-75.522895,estimated
+U0160,Avenida Pedro de Heredia con Carrera 32A,10.411013,-75.519745,estimated
+U0161,Avenida Pedro de Heredia con Calle 30,10.409078,-75.516502,estimated
+U0162,Calle 26A con Carrera 51,10.39814,-75.502504,estimated
+U0163,Transversal 52 con Diagonal 30,10.395512,-75.504564,estimated
+U0164,Transversal 48 con Diagonal 30,10.392113,-75.503895,estimated
+U0165,Calle 37 con Carrera 103,10.383374,-75.45801,estimated
+U0166,Bayunca,10.537818,-75.390935,estimated
+U0167,Canapote,10.441856,-75.525631,estimated
+U0168,La Cordialidad - Flor del Campo,10.436168,-75.418116,estimated
+U0169,La Cordialidad - Flor del Campo,10.428245,-75.422361,estimated
+U0170,La Cordialidad - Flor del Campo,10.418452,-75.434885,estimated
+U0171,Diagonal 32 con La Cordialidad,10.395943,-75.477026,estimated
+U0172,Calle 31A con La Cordialidad,10.394827,-75.479616,estimated
+U0173,Avenida Pedro de Heredia con La Cordialidad,10.393545,-75.48298,estimated
+U0174,Avenida Pedro de Heredia con Carrera 69,10.394586,-75.486387,estimated
+U0175,Avenida Pedro de Heredia con Carrera 63,10.395096,-75.48992,estimated
+U0176,Avenida Pedro de Heredia con Carrera 58A,10.397658,-75.492623,estimated
+U0177,Avenida Pedro de Heredia - Chiquinquirá,10.400964,-75.49388,estimated
+U0178,Avenida Pedro de Heredia con Carrera 55,10.402946,-75.496032,estimated
+U0179,Avenida Pedro de Heredia con Carrera 51,10.405244,-75.499363,estimated
+U0180,Bayunca,10.537706,-75.390877,estimated
+U0181,Calle 60 con Carrera 16,10.438945,-75.526339,estimated
+U0182,Avenida Pedro de Heredia con Carrera 44,10.408086,-75.512697,estimated
+U0183,Avenida Pedro de Heredia con Carrera 46,10.407504,-75.509366,estimated
+U0184,Avenida Pedro de Heredia con Carrera 49,10.40684,-75.505493,estimated
+U0185,Avenida Pedro de Heredia con Carrera 50,10.406174,-75.501901,estimated
+U0186,Avenida Pedro de Heredia con Carrera 52,10.404287,-75.498539,estimated
+U0187,Avenida Pedro de Heredia con Carrera 56,10.402346,-75.495626,estimated
+U0188,Avenida Pedro de Heredia con Carrera 57,10.399595,-75.493818,estimated
+U0189,Avenida Pedro de Heredia con Carrera 60A,10.396193,-75.491815,estimated
+U0190,Calle 30A con Carrera 63A,10.394417,-75.488867,estimated
+U0191,Avenida Pedro de Heredia con Transversal 73,10.39369,-75.484129,estimated
+U0192,Diagonal 31D con La Cordialidad,10.394085,-75.48053,estimated
+U0193,Diagonal 32 con La Cordialidad,10.395602,-75.476838,estimated
+U0194,Transversal 51 con La Cordialidad,10.396968,-75.473755,estimated
+U0195,La Cordialidad - Tienda Ara,10.404863,-75.454349,estimated
+U0196,Rotonda del Pozón con Variante de Cartagena,10.406982,-75.448933,estimated
+U0197,La Cordialidad - Puesto Policía vial,10.409446,-75.446329,estimated
+U0198,Carrera 113 con La Cordialidad,10.412786,-75.441783,estimated
+U0199,La Cordialidad - Flor del Campo,10.415399,-75.43927,estimated
+U0200,La Cordialidad - Flor del Campo,10.417304,-75.436188,estimated
+U0201,La Cordialidad - Flor del Campo,10.42537,-75.424389,estimated
+U0202,La Cordialidad - Flor del Campo,10.432985,-75.419656,estimated
+U0203,La Cordialidad - Flor del Campo,10.440922,-75.41548,estimated
+U0204,La Cordialidad,10.449747,-75.413743,estimated
+U0205,La Cordialidad,10.458265,-75.411163,estimated
+U0206,La Cordialidad,10.46717,-75.41186,estimated
+U0207,La Cordialidad,10.476002,-75.411795,estimated
+U0208,La Cordialidad,10.484797,-75.409892,estimated
+U0209,La Cordialidad,10.493598,-75.40801,estimated
+U0210,Bayunca,10.502393,-75.406102,estimated
+U0211,La Cordialidad - Bayunca,10.511103,-75.403921,estimated
+U0212,La Cordialidad - Bayunca,10.51918,-75.400357,estimated
+U0213,La Cordialidad - Bayunca,10.527965,-75.398867,estimated
+U0214,Bayunca,10.535723,-75.394544,estimated
+U0215,El Laguito,10.394085,-75.56019,estimated
+U0216,Flor del Campo,10.423481,-75.446889,estimated
+U0217,Avenida El Retorno - Centro Comercial Pierino Gallo,10.396313,-75.5623,estimated
+U0218,Calle 29D con Carrera 20A,10.418158,-75.533124,estimated
+U0219,Calle 29D con Carrera 22,10.41636,-75.530017,estimated
+U0220,Calle 29A con Carrera 22,10.414004,-75.533046,estimated
+U0221,Calle 27 con Carrera 22,10.412309,-75.53578,estimated
+U0222,Transversal 40 con Diagonal 24,10.404271,-75.518575,estimated
+U0223,Carrera 41 con Diagonal 27,10.405095,-75.515637,estimated
+U0224,Calle 30A con Diagonal 30,10.40508,-75.506934,estimated
+U0225,Calle 30D con Diagonal 30,10.405328,-75.504251,estimated
+U0226,Transversal 50 con Calle 30F,10.403668,-75.50243,estimated
+U0227,Calle 24A con Carrera 57A,10.394398,-75.496125,estimated
+U0228,Puerto Rey,10.481802,-75.462798,estimated
+U0229,Puerto Rey,10.480751,-75.465361,estimated
+U0230,Puerto Rey,10.480135,-75.468976,estimated
+U0231,Puerto Rey,10.480134,-75.47251,estimated
+U0232,Vía a Puerto Rey - Tierra Baja,10.483052,-75.473888,estimated
+U0233,Vía a Puerto Rey con La Pica,10.486593,-75.474597,estimated
+U0234,Vía a Puerto Rey con La Principal,10.489723,-75.476626,estimated
+U0235,Tierra Baja,10.492779,-75.476213,estimated
+U0236,Tierra Baja,10.49631,-75.476982,estimated
+U0237,Tierra Baja,10.499075,-75.476768,estimated
+U0238,Calle 51A con Carrera 17,10.433781,-75.529837,estimated
+U0239,Calle 47 con Carrera 17,10.431225,-75.532409,estimated
+U0240,Calle 30 con Calle 31,10.42076,-75.538779,estimated
+U0241,Calle 29B - Pie del Cerro,10.419701,-75.536325,estimated
+U0242,Calle 29B con Carrera 20A,10.417033,-75.53415,estimated
+U0243,Calle 29B con Carrera 22,10.414767,-75.53187,estimated
+U0244,Calle 29B con Carrera 22B,10.412649,-75.528962,estimated
+U0245,Calle 29B con Carrera 26,10.412213,-75.526236,estimated
+U0246,Transversal 26 con Calle 29B,10.409936,-75.523561,estimated
+U0247,Transversal 37 con Calle 29B,10.40641,-75.523299,estimated
+U0248,Transversal 45A con Diagonal 22,10.399436,-75.51886,estimated
+U0249,Transversal 47A con Diagonal 22A,10.39814,-75.517751,estimated
+U0250,Transversal 47D con Diagonal 26A,10.397021,-75.51524,estimated
+U0251,Transversal 50B con Diagonal 26A,10.39427,-75.515062,estimated
+U0252,Transversal 47B con Diagonal 22A,10.393636,-75.512113,estimated
+U0253,Transversal 51A con Transversal 52,10.391381,-75.513993,estimated
+U0254,Transversal 52 con Diagonal 24,10.38934,-75.510983,estimated
+U0255,Transversal 52 con Diagonal 27B Bis,10.388515,-75.507441,estimated
+U0256,Diagonal 29B con Diagonal 29F,10.389017,-75.504969,estimated
+U0257,Transversal 48 con Diagonal 29B,10.39191,-75.50666,estimated
+U0258,Transversal 46 con Diagonal 30,10.39357,-75.504228,estimated
+U0259,Transversal 49 con Calle 23,10.391482,-75.501749,estimated
+U0260,El Pozón,10.409082,-75.450843,estimated
+U0261,Flor del Campo,10.412021,-75.452801,estimated
+U0262,El Pozón,10.415295,-75.454319,estimated
+U0263,El Pozón,10.418443,-75.456089,estimated
+U0264,Flor del Campo,10.421611,-75.45782,estimated
+U0265,Flor del Campo,10.424752,-75.459639,estimated
+U0266,Transversal 73F con Carrera 91,10.417984,-75.458007,estimated
+U0267,Transversal 73C con Carrera 88,10.415686,-75.459086,estimated
+U0268,Transversal 70 con Carrera 88,10.412514,-75.457387,estimated
+U0269,Transversal 64 con Carrera 88,10.409284,-75.455781,estimated
+U0270,Carrera 88 con Carrera 89,10.406186,-75.454212,estimated
+U0271,La Cordialidad - Flor del Campo,10.415464,-75.43933,estimated
+U0272,Calle 5A con Carrera 12,10.393129,-75.549386,estimated
+U0273,El Pozón,10.404714,-75.447945,estimated
+U0274,Variante de Cartagena - Villa Estrella,10.401679,-75.446106,estimated
+U0275,Variante de Cartagena - La Carolina,10.398207,-75.446877,estimated
+U0276,Camino a Aguas Prietas con Variante de Cartagena,10.395258,-75.447693,estimated
+U0277,Variante de Cartagena - Villa Grande de Indias 2,10.375106,-75.451981,estimated
+U0278,Villa Grande de Indias 2,10.372214,-75.453616,estimated
+U0279,Avenida Pedro de Heredia con Carrera 122,10.373347,-75.456994,estimated
+U0280,Calle 25 con Carrera 83,10.381969,-75.469439,estimated
+U0281,Calle 21 con Carrera 83,10.378979,-75.471471,estimated
+U0282,Avenida El Bosque con Avenida del Lago,10.405555,-75.524156,estimated
+U0283,Avenida El Bosque - Martínez Martelo,10.407439,-75.527224,estimated
+U0284,Calle 29 con Carrera 23A,10.41223,-75.533234,estimated
+U0285,Carrera 17 con Puente de Manga,10.419281,-75.540964,estimated
+U0286,Calle 31 con Carrera 17,10.422325,-75.539996,estimated
+U0287,Avenida Santander - San Diego,10.430422,-75.547295,estimated
+U0288,Avenida Santander con El Boquetillo,10.428553,-75.549736,estimated
+U0289,Avenida Santander - Colegio Mayor de Bolívar,10.426381,-75.552633,estimated
+U0290,Avenida Santander con Calle 33,10.423602,-75.554467,estimated
+U0291,Avenida Blas de Lezo con Avenida San Martín,10.419359,-75.552819,estimated
+U0292,CAI El Limbo,10.41602,-75.551456,estimated
+U0293,Calle 14 con Carrera 1,10.412923,-75.551349,estimated
+U0294,Calle 11 con Carrera 1,10.408854,-75.551941,estimated
+U0295,Calle 9 con Carrera 1,10.405966,-75.554316,estimated
+U0296,Calle 7 con Carrera 1,10.402816,-75.556789,estimated
+U0297,Calle 5 con Carrera 1,10.400313,-75.559575,estimated
+U0298,Calle 4 con Carrera 3,10.397858,-75.559674,estimated
+U0299,Calle 5 con Carrera 6,10.396645,-75.556953,estimated
+U0300,Calle 5A con Carrera 8,10.395829,-75.553861,estimated
+U0301,Puerto Rey,10.481796,-75.46267,estimated
+U0302,Tierra Baja,10.496013,-75.47775,estimated
+U0303,Tierra Baja,10.492479,-75.477024,estimated
+U0304,Vía a Puerto Rey con La Principal,10.48979,-75.476797,estimated
+U0305,Vía a Puerto Rey con La Pica,10.48673,-75.47484,estimated
+U0306,Vía a Puerto Rey - Tierra Baja,10.483269,-75.474059,estimated
+U0307,Puerto Rey,10.480075,-75.472788,estimated
+U0308,Puerto Rey,10.479945,-75.469179,estimated
+U0309,Puerto Rey,10.480604,-75.465599,estimated
+U0310,Punta Canoa,10.554881,-75.4974,estimated
+U0311,Vía al Mar - Crespo,10.455102,-75.511886,estimated
+U0312,Vía al Mar - Crespo,10.460673,-75.505012,estimated
+U0313,Carrera 9 - La Boquilla,10.463336,-75.502558,estimated
+U0314,Calle 35 con Carrera 9,10.466638,-75.499586,estimated
+U0315,Calle 38 con Carrera 9,10.469565,-75.499138,estimated
+U0316,Calle 48 con Carrera 9,10.472922,-75.496316,estimated
+U0317,Calle 55 con Carrera 9,10.474985,-75.494607,estimated
+U0318,Calle 74 con Carrera 11,10.477877,-75.492466,estimated
+U0319,Vía al Mar con Calle 78,10.478255,-75.490142,estimated
+U0320,La Boquilla,10.481148,-75.488041,estimated
+U0321,La Boquilla,10.484293,-75.486261,estimated
+U0322,Vía al Mar - Tierra Baja,10.487427,-75.484467,estimated
+U0323,Vía al Mar - Tierra Baja,10.490487,-75.482557,estimated
+U0324,Tierra Baja,10.49352,-75.480587,estimated
+U0325,Vía al Mar - Tierra Baja,10.496012,-75.478506,estimated
+U0326,Tierra Baja,10.494633,-75.477162,estimated
+U0327,Centro Educativo Tierra Baja,10.491128,-75.476341,estimated
+U0328,Tierra Baja,10.492897,-75.476594,estimated
+U0329,Tierra Baja,10.496395,-75.477485,estimated
+U0330,Serena del Mar,10.532283,-75.462086,estimated
+U0331,Pontezuela,10.540878,-75.45944,estimated
+U0332,Pontezuela,10.5602,-75.459152,estimated
+U0333,Punta Canoa,10.561236,-75.468176,estimated
+U0334,Punta Canoa,10.565403,-75.476026,estimated
+U0335,Punta Canoa,10.559832,-75.483025,estimated
+U0336,Punta Canoa,10.55584,-75.491048,estimated
+U0337,Punta Canoa,10.55529,-75.495704,estimated
+U0338,Pasacaballos,10.280428,-75.511019,estimated
+U0339,Avenida El Bosque con Avenida del Lago,10.405511,-75.524424,estimated
+U0340,Corredor Vial de Cartagena con Vía Mamonal,10.379376,-75.502897,estimated
+U0341,Vía Mamonal - Nuevo Campestre,10.376056,-75.504244,estimated
+U0342,Calle 7A - Bellavista,10.372713,-75.505527,estimated
+U0343,Vía Mamonal con Calle 3,10.369439,-75.50662,estimated
+U0344,Vía Mamonal - Villa Barraza,10.366207,-75.507888,estimated
+U0345,Vía Mamonal - Villa Barraza,10.362605,-75.507878,estimated
+U0346,Vía Mamonal - Puerta de Hierro,10.359419,-75.506284,estimated
+U0347,Vía Mamonal con Calle Principal de Arroz Barato,10.357474,-75.504886,estimated
+U0348,Vía Mamonal - Puerta de Hierro,10.354755,-75.502515,estimated
+U0349,Vía Mamonal - Puerta de Hierro,10.354594,-75.498896,estimated
+U0350,Vía Mamonal - Puerta de Hierro,10.352726,-75.496265,estimated
+U0351,Policarpa,10.349253,-75.495317,estimated
+U0352,Vía Mamonal con Calle 72,10.345783,-75.494877,estimated
+U0353,Policarpa,10.343337,-75.497436,estimated
+U0354,Policarpa,10.341164,-75.500349,estimated
+U0355,Vía Mamonal - Policarpa,10.338971,-75.503248,estimated
+U0356,Vía Mamonal - Policarpa,10.336594,-75.506006,estimated
+U0357,Policarpa,10.333062,-75.505714,estimated
+U0358,Policarpa,10.329589,-75.50476,estimated
+U0359,Vía Mamonal - Policarpa,10.326114,-75.503814,estimated
+U0360,Vía Mamonal - Policarpa,10.322645,-75.502848,estimated
+U0361,Vía Mamonal - Policarpa,10.319185,-75.501848,estimated
+U0362,Policarpa,10.315656,-75.50124,estimated
+U0363,Vía Mamonal - Pasacaballos,10.312065,-75.50118,estimated
+U0364,Vía Mamonal - Pasacaballos,10.308479,-75.500884,estimated
+U0365,Vía Mamonal - Pasacaballos,10.304906,-75.501071,estimated
+U0366,Pasacaballos,10.301415,-75.501394,estimated
+U0367,Vía Mamonal - Pasacaballos,10.298631,-75.503472,estimated
+U0368,Vía Mamonal - Pasacaballos,10.297363,-75.506888,estimated
+U0369,Vía Mamonal - Pasacaballos,10.295808,-75.510186,estimated
+U0370,Vía Mamonal - Pasacaballos,10.294037,-75.513383,estimated
+U0371,Vía Mamonal con Calle 29,10.290741,-75.516362,estimated
+U0372,Pasacaballos,10.288295,-75.519021,estimated
+U0373,Pasacaballos,10.284919,-75.519197,estimated
+U0374,Pasacaballos,10.283707,-75.516818,estimated
+U0375,Calle 15 con Carrera 22,10.281635,-75.513726,estimated
+U0376,Transversal 35 con Calle 29B,10.406875,-75.52301,estimated
+U0377,Transversal 36 con Carrera 28,10.407092,-75.519386,estimated
+U0378,Calle 29 con Carrera 39,10.407203,-75.515984,estimated
+U0379,Transversal 40 con Diagonal 26,10.404774,-75.517444,estimated
+U0380,Transversal 44D con Diagonal 26,10.401072,-75.516405,estimated
+U0381,Transversal 46 con Diagonal 27B Bis,10.391839,-75.50794,estimated
+U0382,Carrera 80E - El Recreo,10.38776,-75.469668,estimated
+U0383,Calle 39 con Carrera 104,10.384099,-75.456059,estimated
+U0384,Calle 39 - Villa Grande de Indias 1,10.38196,-75.453117,estimated
+U0385,Villa Grande de Indias 2,10.380144,-75.454043,estimated
+U0386,Villa Grande de Indias 2,10.382459,-75.456825,estimated
+U0387,Membrillal,10.334557,-75.471037,estimated
+U0388,Carrera 56A - El Campestre,10.381811,-75.500674,estimated
+U0389,Carrera 57 con Carrera 58A,10.376884,-75.499829,estimated
+U0390,Vía Mamonal con Calle 3B,10.370333,-75.506285,estimated
+U0391,Vía Mamonal con Calle Principal de Arroz Barato,10.354933,-75.49775,estimated
+U0392,Calle Principal de Arroz Barato con Carrera 4,10.355378,-75.494211,estimated
+U0393,Calle 8 con Carrera 7,10.357617,-75.490448,estimated
+U0394,Arroz Barato,10.356658,-75.488694,estimated
+U0395,Calle 70 con Carrera 92,10.353061,-75.488681,estimated
+U0396,Calle 70 con Calle Principal de Arroz Barato,10.349486,-75.488726,estimated
+U0397,Calle 11 con Calle Principal de Arroz Barato,10.34514,-75.486607,estimated
+U0398,Vía Mamonal - Policarpa,10.342348,-75.48515,estimated
+U0399,Membrillal,10.339169,-75.483474,estimated
+U0400,Membrillal,10.335842,-75.482568,estimated
+U0401,Membrillal,10.332243,-75.482601,estimated
+U0402,Membrillal,10.329439,-75.482037,estimated
+U0403,Membrillal,10.333048,-75.482125,estimated
+U0404,Vía a Membrillal,10.33472,-75.480196,estimated
+U0405,Vía a Membrillal,10.334661,-75.47654,estimated
+U0406,Vía a Membrillal,10.334602,-75.472884,estimated
+U0407,Flor del Campo,10.424116,-75.44352,estimated
+U0408,Flor del Campo,10.422008,-75.442034,estimated
+U0409,Flor del Campo,10.418668,-75.440959,estimated
+U0410,La Cordialidad - Flor del Campo,10.416181,-75.438627,estimated
+U0411,Transversal 72B con Diagonal 33,10.401778,-75.475268,estimated
+U0412,Calle 30 con Carrera 54,10.399185,-75.499311,estimated
+U0413,Calle 28 con Carrera 41,10.405774,-75.515471,estimated
+U0414,Calle 29B con Carrera 22,10.414702,-75.531859,estimated
+U0415,Calle 29D con Carrera 21C,10.416828,-75.530628,estimated
+U0416,Calle 29D con Carrera 20,10.41895,-75.53339,estimated
+U0417,Carrera 1 con Laguito,10.397508,-75.562839,estimated
+U0418,Carrera 1 con Playa del Laguito,10.395087,-75.562563,estimated
+U0419,Variante de Cartagena - Villa Grande de Indias 2,10.378287,-75.451413,estimated
+U0420,Avenida Daniel Lemaitre con Avenida Luis Carlos López,10.424277,-75.543993,estimated
+U0421,Calle 30A con Calle Real del Espinal,10.422192,-75.541398,estimated
+U0422,Transversal 47D con Diagonal 22A,10.397037,-75.516908,estimated
+U0423,Transversal 51 con Diagonal 27A Bis,10.389455,-75.508122,estimated
+U0424,Centro Educativo Mentes Brillantes,10.381435,-75.455832,estimated
+U0425,Calle 4 con Carrera 6,10.395881,-75.558194,estimated
+U0426,Calle 30 con Calle 31,10.420866,-75.538692,estimated
+U0427,Calle 30 con Marginal de San Lázaro,10.422099,-75.541338,estimated
+U0428,Transversal 53A con Diagonal 29B,10.388654,-75.504878,estimated
+U0429,Calle 22B con Carrera 62A,10.386717,-75.489989,estimated
+U0430,Calle 20 con Carrera 65,10.383666,-75.489546,estimated
+U0431,Calle 21 con Carrera 82,10.379688,-75.472666,estimated
+U0432,Calle 25 con Carrera 82,10.382705,-75.470691,estimated
+U0433,Carrera 106 con La Cordialidad,10.411276,-75.444613,estimated
+U0434,Transversal 56 con Carrera 89,10.407408,-75.452963,estimated
+U0435,Transversal 62 con Carrera 91,10.410127,-75.453673,estimated
+U0436,Transversal 60 con Carrera 91,10.409389,-75.453274,estimated
+U0437,Transversal 47 con Diagonal 30,10.393227,-75.504085,estimated
+U0438,Transversal 46 con Diagonal 29B,10.392478,-75.507031,estimated
+U0439,Transversal 51 con Diagonal 27B Bis,10.38941,-75.507295,estimated
+U0440,Transversal 51 con Diagonal 24,10.390045,-75.510678,estimated
+U0441,Transversal 52 con Diagonal 22A,10.390913,-75.513413,estimated
+U0442,Transversal 47D con Diagonal 22A,10.392848,-75.512462,estimated
+U0443,Transversal 50B con Diagonal 26A,10.394396,-75.515066,estimated
+U0444,Transversal 47D con Diagonal 26A,10.397176,-75.515241,estimated
+U0445,La Boquilla,10.479579,-75.491577,estimated
+U0446,Carrera 9 - Inspección de policía,10.476507,-75.493428,estimated
+U0447,Calle 51 con Carrera 9,10.473817,-75.495636,estimated
+U0448,Carrera 9 - La Boquilla,10.4712,-75.498117,estimated
+U0449,Vía al Mar con Carrera 9,10.468294,-75.498405,estimated
+U0450,Carrera 9 - Crespo,10.461659,-75.504311,estimated
+U0451,Vía al Mar con Calle 22,10.45875,-75.507248,estimated
+U0452,Carrera 57 con Diagonal 30,10.379083,-75.496783,estimated
+U0453,Carrera 60C con Diagonal 29,10.376167,-75.495941,estimated
+U0454,Calle 9 con Carrera 64,10.375361,-75.492965,estimated
+U0455,La Cordialidad - Flor del Campo,10.419582,-75.433599,estimated
+U0456,La Cordialidad - Flor del Campo,10.417411,-75.43652,estimated
+U0457,Vía al Mar con Carrera 12,10.469674,-75.49715,estimated
+U0458,Vía al Mar con Calle 47,10.471928,-75.495479,estimated
+U0459,Vía al Mar con Calle 55,10.474396,-75.493649,estimated
+U0460,Vía al Mar con Calle 74,10.477092,-75.491038,estimated
+U0461,Carrera 80E - El Recreo,10.387617,-75.469931,estimated
+U0462,La Cordialidad - Los Chagualos,10.394187,-75.481392,estimated
+U0463,Transversal 46 con Diagonal 29F,10.39374,-75.504728,estimated
+U0464,Transversal 49 con Diagonal 27B Bis,10.390383,-75.507126,estimated
+U0465,Transversal 51 con Diagonal 26A,10.390062,-75.509408,estimated
+U0466,Transversal 50B con Diagonal 26A,10.394359,-75.515019,estimated
+U0467,Transversal 44 con Diagonal 26,10.402828,-75.516776,estimated
+U0468,Transversal 40 con Carrera 40,10.405082,-75.516414,estimated
+U0469,Transversal 36 con Carrera 38,10.40751,-75.516702,estimated
+U0470,Transversal 36 con Transversal 42,10.407167,-75.520325,estimated
+U0471,Avenida Santander con Calle 33,10.42376,-75.554409,estimated
+U0472,Avenida Blas de Lezo con Avenida San Martín,10.419397,-75.552717,estimated
+U0473,Avenida San Martín con Carrera 1,10.415822,-75.551028,estimated
+U0474,Calle 13 con Carrera 1,10.411901,-75.55141,estimated
+U0475,Calle 9 con Carrera 1,10.405911,-75.55426,estimated
+U0476,Calle 5 con Carrera 1,10.4002,-75.559483,estimated
+U0477,Pasacaballos,10.280575,-75.511018,estimated
+U0478,Calle 15 con Carrera 21,10.282178,-75.514196,estimated
+U0479,Pasacaballos,10.283784,-75.517343,estimated
+U0480,Vía Mamonal - Pasacaballos,10.285496,-75.518938,estimated
+U0481,Vía Mamonal - Pasacaballos,10.288911,-75.517983,estimated
+U0482,Vía Mamonal con Calle 29,10.290644,-75.516239,estimated
+U0483,Vía Mamonal - Pasacaballos,10.293343,-75.513819,estimated
+U0484,Pasacaballos,10.295319,-75.510833,estimated
+U0485,Pasacaballos,10.296876,-75.507537,estimated
+U0486,Vía Mamonal - Pasacaballos,10.298271,-75.504194,estimated
+U0487,Vía Mamonal - Pasacaballos,10.300616,-75.501632,estimated
+U0488,Vía Mamonal - Pasacaballos,10.304077,-75.500883,estimated
+U0489,Vía Mamonal - Pasacaballos,10.307651,-75.500691,estimated
+U0490,Vía Mamonal - Pasacaballos,10.311234,-75.500993,estimated
+U0491,Vía Mamonal - Policarpa,10.31483,-75.501034,estimated
+U0492,Vía Mamonal - Policarpa,10.318405,-75.501491,estimated
+U0493,Vía Mamonal - Policarpa,10.321874,-75.502469,estimated
+U0494,Policarpa,10.325345,-75.503426,estimated
+U0495,Vía Mamonal - Policarpa,10.328817,-75.504383,estimated
+U0496,Vía Mamonal - Policarpa,10.332286,-75.505346,estimated
+U0497,Vía Mamonal - Policarpa,10.335764,-75.506095,estimated
+U0498,Vía Mamonal - Policarpa,10.338348,-75.503781,estimated
+U0499,Vía Mamonal - Policarpa,10.34055,-75.500892,estimated
+U0500,Vía Mamonal - Policarpa,10.342333,-75.497875,estimated
+U0501,Vía Mamonal - Policarpa,10.343479,-75.494849,estimated
+U0502,Vía Mamonal con Calle 72,10.345828,-75.494656,estimated
+U0503,Vía Mamonal - Policarpa,10.349366,-75.495141,estimated
+U0504,Puerta de Hierro,10.352842,-75.496087,estimated
+U0505,Vía Mamonal con Calle Principal de Arroz Barato,10.354927,-75.49793,estimated
+U0506,Vía Mamonal - Puerta de Hierro,10.354718,-75.501574,estimated
+U0507,Vía Mamonal con Calle Principal de Arroz Barato,10.35755,-75.504711,estimated
+U0508,Vía Mamonal - Puerta de Hierro,10.360503,-75.506799,estimated
+U0509,Vía Mamonal - Villa Barraza,10.363834,-75.50769,estimated
+U0510,Vía Mamonal con Calle 2,10.368446,-75.507141,estimated
+U0511,Vía Mamonal con Calle 3B,10.370419,-75.506053,estimated
+U0512,Vía Mamonal - Bellavista,10.37381,-75.50484,estimated
+U0513,Transversal 48A con Diagonal 22,10.396114,-75.517608,estimated
+U0514,Calle 39 con Variante de Cartagena,10.38113,-75.450899,estimated
+U0515,Calle 39 - Villa Grande de Indias 1,10.382698,-75.453886,estimated
+U0516,Calle 39 con Carrera 103,10.38494,-75.456782,estimated
+U0517,Calle 35 con Carrera 103,10.382258,-75.459257,estimated
+U0518,Transversal 52 con Diagonal 26A,10.389231,-75.509738,estimated
+U0519,Calle 39 con Carrera 15,10.428712,-75.536894,estimated
+U0520,Flor del Campo,10.422196,-75.44193,estimated
+U0521,Transversal 80 - Flor del Campo,10.425002,-75.445881,estimated
+U0522,Membrillal,10.334664,-75.470988,estimated
+U0523,Vía a Membrillal - Escuela de Membrillal,10.334818,-75.474619,estimated
+U0524,Vía a Membrillal,10.334871,-75.478275,estimated
+U0525,Vía Mamonal con Vía a Membrillal,10.334911,-75.482069,estimated
+U0526,Vía Mamonal - Membrillal,10.338048,-75.482505,estimated
+U0527,Vía Mamonal - Policarpa,10.341252,-75.484171,estimated
+U0528,Calle 11 con Calle Principal de Arroz Barato,10.34504,-75.48637,estimated
+U0529,Calle 70A con Calle Principal de Arroz Barato,10.348494,-75.488138,estimated
+U0530,Calle 70 con Carrera 92,10.353021,-75.488523,estimated
+U0531,Arroz Barato,10.356619,-75.488537,estimated
+U0532,Calle 8 con Carrera 7,10.357818,-75.490339,estimated
+U0533,Calle Principal de Arroz Barato con Carrera 7,10.355312,-75.492875,estimated
+U0534,Calle Principal de Arroz Barato - Puerta de Hierro,10.355948,-75.496427,estimated
+U0535,Vía Mamonal con Calle Principal de Arroz Barato,10.354922,-75.497959,estimated
+U0536,Calle 7A con Carrera 57,10.372307,-75.503314,estimated
+U0537,Calle 7C con Carrera 58A,10.37321,-75.500229,estimated
+U0538,Carrera 57 con Carrera 58A,10.376858,-75.499663,estimated
+U0539,Calle 12 con Carrera 56D,10.379273,-75.500537,estimated
+U0540,Carrera 56A - El Campestre,10.38193,-75.500444,estimated
+U0541,Calle 16 con Carrera 57D,10.382611,-75.495103,estimated
+U0542,Calle 22D con Carrera 82,10.382343,-75.471161,estimated
+U0543,Calle 20 con Carrera 82,10.379297,-75.473107,estimated
+U0544,Calle 19 con Carrera 66,10.382784,-75.489182,estimated
+U0545,Calle 21A con Carrera 63,10.385342,-75.489707,estimated
+U0546,Transversal 56 con Diagonal 49,10.388262,-75.491345,estimated
+U0547,Carrera 113 con La Cordialidad,10.412943,-75.44202,estimated
+U0548,Calle 9 con Carrera 64,10.375576,-75.493168,estimated
+U0549,Carrera 60 con Diagonal 29,10.376794,-75.4965,estimated
+U0550,Avenida Pedro de Heredia con Transversal 33,10.409936,-75.517325,estimated
+U0551,Avenida Pedro de Heredia con Calle Real del Espinal,10.425277,-75.539515,estimated
+U0552,Terminal de Transportes,10.401763,-75.459222,estimated
+U0553,Diagonal 21B con Diagonal 21C,10.391323,-75.519136,estimated
+U0554,Avenida El Bosque - Martínez Martelo,10.407357,-75.527251,estimated
+U0555,Terminal de Transportes,10.400881,-75.458787,estimated
+U0556,Nueva Israel,10.362615,-75.499334,estimated
+U0557,Calle 42 con Carrera 17,10.429038,-75.534593,estimated
+U0558,Carrera 60E con Diagonal 28,10.373808,-75.496374,estimated
+U0559,Calle 7A - Antonio José De Sucre,10.371784,-75.497126,estimated
+U0560,El Libertador,10.369039,-75.498029,estimated
+U0561,Villa Rosa,10.366832,-75.498723,estimated
+U0562,Villa Grande de Indias 2,10.381742,-75.457227,estimated
+U0563,Calle 35 con Carrera 102,10.382714,-75.459869,estimated
+U0564,Calle 35 con Carrera 87,10.385319,-75.463916,estimated
+U0565,Avenida Pedro de Heredia con Calle 30,10.38384,-75.468036,estimated
+U0566,Avenida Pedro de Heredia con Carrera 100,10.380304,-75.463918,estimated
+U0567,Villa Grande de Indias 2,10.380159,-75.454312,estimated
+U0568,Transversal 84 con Calle 30,10.384498,-75.465915,estimated
+U0569,Calle 35 con Carrera 88,10.384979,-75.463142,estimated
+U0570,Calle 35 con Carrera 104,10.38138,-75.458589,estimated
+U0571,Centro Educativo Mentes Brillantes,10.380729,-75.45583,estimated
+U0572,Calle 22 con Carrera 83B,10.378113,-75.469442,estimated
+U0573,Calle 22a con Calle 22b,10.377603,-75.467293,estimated
+U0574,Nueva Israel,10.362625,-75.499206,estimated
+U0575,Villa Rosa,10.366165,-75.49878,estimated
+U0576,Calle 3 - El Libertador,10.368975,-75.498915,estimated
+U0577,Antonio José De Sucre,10.370926,-75.497021,estimated
+U0578,Calle 70 con Calle 7C,10.373116,-75.495836,estimated
+U0579,Carrera 57 con Diagonal 28,10.376256,-75.49804,estimated
+U0580,Transversal 53 con Diagonal 21D,10.390291,-75.517425,estimated
+U0581,La Boquilla,10.478911,-75.491554,estimated
+U0582,Calle 39 con Carrera 12,10.469489,-75.49837,estimated
+U0583,La Boquilla,10.478824,-75.491426,estimated
+U0584,Vía al Mar con Calle 38,10.468581,-75.498164,estimated

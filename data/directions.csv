@@ -1,0 +1,43 @@
+pattern_id,route_id,direction_id,headsign
+15_0,15,0,Centro
+15_1,15,1,Membrillal
+16_0,16,0,Centro
+16_1,16,1,Albornoz
+20_0,20,0,Laguito
+20_1,20,1,La Boquilla
+25_0,25,0,Castillogrande
+25_1,25,1,Pozón
+29A_0,29A,0,Centro
+29A_1,29A,1,Flor del Campo
+29B_0,29B,0,Centro
+29B_1,29B,1,Flor del Campo
+30A_0,30A,0,Centro
+30A_1,30A,1,Flor del Campo
+31_0,31,0,Laguito
+31_1,31,1,Flor del Campo
+34_0,34,0,Centro
+34_1,34,1,Pasacaballos
+36_0,36,0,Centro
+36_1,36,1,El Rodeo
+37_0,37,0,Centro
+37_1,37,1,Villa Grande
+37B_0,37B,0,Bocagrande por Zaragocilla
+37B_1,37B,1,El Rodeo por Zaragocilla
+37B2_0,37B,0,Bocagrande por Crisanto Luque
+37B2_1,37B,1,El Rodeo por Crisanto Luque
+38_0,38,0,Centro
+38_1,38,1,Punta Canoa
+44_0,44,0,Centro
+44_1,44,1,Terminal de Transportes
+46A_0,46,0,Bocagrande
+46A_1,46,1,San José de los Campanos
+46B_0,46,0,Bocagrande
+46B_1,46,1,San José de los Campanos
+47_0,47,0,La Boquilla
+47_1,47,1,San José de los Campanos
+47M_0,47M,0,Manzanillo del Mar
+47M_1,47M,1,San José de los Campanos
+47P_0,47P,0,Puerto Rey por Tierra Baja
+47P_1,47P,1,San José de los Campanos
+50_0,BAYUNCA,0,Centro
+50_1,BAYUNCA,1,Bayunca
